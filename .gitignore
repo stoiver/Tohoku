@@ -16,6 +16,7 @@ anuga_*.log
 _output_*/
 _plot/
 screenshots/
+exports/
 
 # Downloaded / derived rasters and basemap exports.
 # Note: the *input* elevation (Tohoku.pts, sources/*.pts) is tracked and
