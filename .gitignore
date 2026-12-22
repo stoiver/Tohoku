@@ -5,6 +5,7 @@ __pycache__/
 
 # ANUGA simulation output
 *.sww
+*.sww.lock
 *.msh
 *.tsh
 *.tsh.gz
@@ -27,3 +28,8 @@ tohoku_open_dem*.jpg
 _pts_elev_*.npy
 # DART 21418 series written by calibrate_deterministic.py --dart-dt
 calib_*_dart.npy
+
+# CSVs written by notebook_tohoku_open_elevation.ipynb.  Named one by one:
+# polygons/*.csv and observations/*.csv are tracked inputs.
+/dart_21418_tohoku_*_dem.csv
+/scatter_obs_vs_model.csv
